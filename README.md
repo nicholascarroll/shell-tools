@@ -9,6 +9,14 @@ Encrypt and decrypt GNU PGP encrypted text without touching disk.
 -e encrypt  
 -d decrypt  
 
+It is a thin shell wrapper around the two core gpg invocations:
+```
+gpg --symmetric --armor
+gpg --quiet --decrypt
+```
+It improves argument handling, GPG_TTY detection and error handling.
+
+
 Usage: 
 
 ```
