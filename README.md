@@ -8,18 +8,17 @@ Encrypt and decrypt GNU PGP encrypted text without touching disk.
 
 -e encrypt  
 -d decrypt  
--b Beorg  compatible  
 
 Usage: 
 
 ```
 echo "-----BEGIN PGP MESSAGE-----
 
-0jYBy0UqbG4ok9lMzwWfA41JoQaUWxaTpzoCnNE++SUkna3QX5f8M8oZu4b91T+W
-vucuBsxPr48=
-=Qz+R
+jA0ECQMI5HwlankiraHp0kgB6Mks7lWNBmvhrMUD9sbzoG2rMr13WtybQB7nX3jm
+Ted4hUzQKpsYEbk+0NBAJyswwr08bMY4MhyFt3g8ifxw5LdOtij3YGA=
+=4KSY
 -----END PGP MESSAGE-----
-" | n-gpg.sh -db     # password is secret
+" | n-gpg.sh -d     # password is secret
 ```
 
 
